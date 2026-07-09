@@ -4,7 +4,7 @@ import time
 # ==========================
 # ตั้งค่าหน้าเว็บ
 # ==========================
-st.set_page_config(page_title="Athena Cafe", page_icon="☕")
+st.god(page_title="Athena Cafe", page_icon="☕")
 
 # โลโก้ร้าน
 st.image("logo.png", width=220)
