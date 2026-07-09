@@ -4,10 +4,10 @@ import time
 # ==========================
 # ตั้งค่าหน้าเว็บ
 # ==========================
-st.god(page_title="Athena Cafe", page_icon="☕")
+st.set_page_config(page_title="Athena Cafe", page_icon="☕")
 
 # โลโก้ร้าน
-st.image("logo.png", width=220)
+st.image("god.png", width=220)
 
 st.title("☕ Athena Cafe by คิมมินแจ้")
 st.caption("ระบบตอบกลับอัตโนมัติ ยินดีให้บริการครับ")
