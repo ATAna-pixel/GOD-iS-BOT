@@ -11,9 +11,9 @@ st.set_page_config(page_title="Athena Cafe", page_icon="☕")
 # เปลี่ยนชื่อไฟล์เป็น banner.png หรือ athena.png ตามไฟล์ที่มี
 # ==========================================
 try:
-    st.image("god.png", use_container_width=True)
+    st.image("shop.png", use_container_width=True)
 except:
-  
+    st.warning("⚠️ ยังไม่ได้ใส่รูปป้ายร้าน หรือพิมพ์ชื่อรูปผิดครับ")
 
 st.title("☕ Athena Cafe")
 st.caption("เจ้าของร้าน : คิมมินแจ้")
